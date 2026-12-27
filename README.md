@@ -6,10 +6,12 @@ Mortgage loan originator with 25+ years in home lending, now building borrower-f
 
 **MortgageEval.com:** [https://mortgageeval.com](https://mortgageeval.com)
 
+**Research / White Paper:** [MortgageEval: Methodology and Preliminary Findings](https://mortgageeval.com/paper) · DOI: [10.5281/zenodo.25400892](https://doi.org/10.5281/zenodo.25400892)
+
 ## Focus
 
 - Borrower-first AI tools for mortgage, including a [Loan Estimate Advisor](https://shaun-barry-portfolio.vercel.app/loan-estimate-advisor) demo that explains a sample Loan Estimate in plain English
-- Safe, useful AI advice for people shopping for or closing on a home — see the public [mortgage borrower-advice eval (v1.1, 78 items, LO-reviewed)](https://github.com/XBitcoinBytes/mortgage-borrower-advice-eval). The full question bank stays private.
+- Safe, useful AI advice for people shopping for or closing on a home — see the public [mortgage borrower-advice eval (v1.1, 78 items, LO-reviewed)](https://github.com/XBitcoinBytes/mortgageeval-open-questions). The full question bank stays private.
 - Financial education through [BitcoinBytes](https://bitcoinbytes.org) and the Clarkston Bitcoin Meetup Group
 
 ## Background
